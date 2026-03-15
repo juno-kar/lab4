@@ -1,7 +1,3 @@
-__pycache__/
-*.pyc
-*.pyd
-*.pyo
-.DS_Store
+**/__pycache__/
 test.py
-
+.DS_Store
