@@ -1,0 +1,7 @@
+{
+  "input_file": "text.txt",
+  "target_lang": "id",
+  "translator_module": "googletrans_v4",
+  "limit_sentences": 3,
+  "output_mode": "screen"
+}

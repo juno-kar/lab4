@@ -1,0 +1,204 @@
+#   | Мова                          | ISO-639 код | Перекладений текст
+----------------------------------------------------------------------
+1   | acehnese                      | ace      | meutuleh lam saboh beureukaih
+2   | afrikaans                     | af       | skryf na 'n lêer
+3   | twi (akan)                    | ak       | kyerɛw kɔ fael bi so
+4   | amharic                       | am       | ወደ ፋይል መጻፍ
+5   | arabic                        | ar       | الكتابة إلى ملف
+6   | assamese                      | as       | এটা ফাইললৈ লিখা
+7   | awadhi                        | awa      | एक फ़ाइल मा लिखब
+8   | aymara                        | ay       | mä archivo ukar qillqaña
+9   | azerbaijani                   | az       | fayla yazmaq
+10  | baluchi                       | bal      | یک فائلے سرا نبشتہ کنگ
+11  | balinese                      | ban      | nyurat ring berkas
+12  | batak toba                    | bbc      | manurat tu sada berkas .
+13  | baoulé                        | bci      | be klɛ fluwa kun su
+14  | belarusian                    | be       | запіс у файл
+15  | bemba                         | bem      | ukulemba muli failo
+16  | tamazight (tifinagh)          | ber      | ⵜⵉⵔⴰ ⴷⴻⴳ ⵓⴼⴰⵢⵍⵓ
+17  | betawi                        | bew      | nulis ke file
+18  | bulgarian                     | bg       | писане във файл
+19  | bhojpuri                      | bho      | कवनो फाइल में लिखल बा
+20  | bikol                         | bik      | pagsurat sa sarong sagunson
+21  | bambara                       | bm       | sɛbɛnni kɛli dosiye dɔ la
+22  | bengali                       | bn       | একটি ফাইলে লেখা
+23  | bosnian                       | bs       | pisanje u fajl
+24  | batak simalungun              | bts      | manuratkon hu sada file
+25  | batak karo                    | btx      | nulisken ku sada berkas .
+26  | buryat                        | bua      | файл руу бэшэлгэ
+27  | catalan                       | ca       | escrivint en un fitxer
+28  | cebuano                       | ceb      | pagsulat sa usa ka file
+29  | kiga                          | cgg      | okuhandikira omu fairo
+30  | chuukese                      | chk      | makkei ngeni ew fail .
+31  | kurdish (sorani)              | ckb      | نووسین بۆ فایلێک
+32  | hakha chin                    | cnh      | file ah ṭial
+33  | corsican                      | co       | scrive à un schedariu
+34  | crimean tatar                 | crh      | файлгъа язув .
+35  | seychellois creole            | crs      | pe ekrir dan en dosye
+36  | czech                         | cs       | zápisu do souboru
+37  | welsh                         | cy       | ysgrifennu i ffeil
+38  | danish                        | da       | skrive til en fil
+39  | german                        | de       | in eine Datei schreiben
+40  | dinka                         | din      | gät në wereŋ yic
+41  | dogri                         | doi      | इक फाइल च लिखना
+42  | dhivehi                       | dv       | ފައިލަކަށް ލިޔުމެވެ
+43  | dyula                         | dyu      | ka sɛbɛri kɛ dosiye dɔ kɔnɔ
+44  | greek                         | el       | εγγραφή σε ένα αρχείο
+45  | english                       | en       | writing to a file
+46  | esperanto                     | eo       | skribante al dosiero
+47  | spanish                       | es       | escribiendo en un archivo
+48  | estonian                      | et       | faili kirjutamine
+49  | basque                        | eu       | fitxategi batean idaztea
+50  | persian                       | fa       | نوشتن در یک فایل
+51  | dari                          | fa-af    | نوشتن در یک فایل
+52  | finnish                       | fi       | kirjoittaa tiedostoon
+53  | filipino (tagalog)            | fil      | pagsulat sa isang file
+54  | fon                           | fon      | wlanwlan dó wema ɖé mɛ
+55  | french                        | fr       | écrire dans un fichier
+56  | friulian                      | fur      | scrivi intun file
+57  | frisian                       | fy       | skriuwen nei in triem
+58  | irish                         | ga       | ag scríobh chuig comhad
+59  | ga                            | gaa      | niŋmaa kɛyaa faili mli
+60  | scots gaelic                  | gd       | sgrìobhadh gu faidhle
+61  | galician                      | gl       | escribir nun ficheiro
+62  | guarani                       | gn       | ohai peteĩ archivo-pe
+63  | konkani                       | gom      | फायलीक बरोवप
+64  | gujarati                      | gu       | ફાઇલમાં લખવું
+65  | hausa                         | ha       | rubuta zuwa fayil
+66  | hawaiian                      | haw      | palapala i ka waihona
+67  | hebrew                        | he       | כתיבה לקובץ
+68  | hindi                         | hi       | किसी फ़ाइल में लिखना
+69  | hiligaynon                    | hil      | pagsulat sa isa ka file
+70  | hmong                         | hmn      | sau rau ib daim ntawv
+71  | croatian                      | hr       | pisanje u datoteku
+72  | hunsrik                       | hrx      | xraype in een file
+73  | haitian creole                | ht       | ekri nan yon dosye
+74  | hungarian                     | hu       | fájlba írás
+75  | armenian                      | hy       | գրել ֆայլին
+76  | iban                          | iba      | nulis ngagai fail
+77  | indonesian                    | id       | menulis ke file
+78  | igbo                          | ig       | na-ede na faịlụ
+79  | ilocano                       | ilo      | panagsurat iti maysa a file
+80  | icelandic                     | is       | skrifa í skrá
+81  | italian                       | it       | scrivere su un file
+82  | hebrew                        | iw       | כתיבה לקובץ
+83  | japanese                      | ja       | ファイルに書き込む
+84  | javanese                      | jv       | nulis menyang file
+85  | javanese                      | jw       | nulis menyang file
+86  | georgian                      | ka       | ფაილში ჩაწერა
+87  | jingpo                        | kac      | file langai mi de ka ai
+88  | q'eqchi'                      | kek      | tz'iib'ak sa' jun li archivo .
+89  | khasi                         | kha      | ka jingthoh sha ka file
+90  | kazakh                        | kk       | файлға жазу
+91  | khmer                         | km       | សរសេរទៅឯកសារ
+92  | kannada                       | kn       | ಫೈಲ್ಗೆ ಬರೆಯುವುದು
+93  | korean                        | ko       | 파일에 쓰기
+94  | krio                          | kri      | raytin to fayl
+95  | kituba                        | ktu      | kusonika na dosie
+96  | kurdish                       | ku       | nivîsandina pelê
+97  | kyrgyz                        | ky       | файлга жазуу
+98  | latin                         | la       | scribebat ad lima
+99  | luxembourgish                 | lb       | schreiwen op eng Datei
+100 | luganda                       | lg       | okuwandiika ku fayiro
+101 | ligurian                      | lij      | scrivendo inte un file
+102 | lombard                       | lmo      | scrif en un file
+103 | lingala                       | ln       | kokoma na dossier moko
+104 | lao                           | lo       | ຂຽນໃສ່ໄຟລ໌
+105 | lithuanian                    | lt       | rašyti į failą
+106 | latgalian                     | ltg      | raksteišona failā .
+107 | luo                           | luo      | ndiko e fail
+108 | mizo                          | lus      | file pakhata ziah
+109 | latvian                       | lv       | rakstīšana failā
+110 | madurese                      | mad      | nolès ka file
+111 | maithili                      | mai      | कोनो फाइल मे लिखब
+112 | makassar                      | mak      | antulisiki mange ri file
+113 | mam                           | mam      | tz´ib´il toj jun u´j
+114 | mauritian creole              | mfe      | ekrir dan enn fisie
+115 | malagasy                      | mg       | manoratra amin'ny rakitra
+116 | meadow mari                   | mhr      | файлыш возымаш
+117 | maori                         | mi       | tuhi ki te kōnae
+118 | minang                        | min      | manulih ka berkas
+119 | macedonian                    | mk       | пишување во датотека
+120 | malayalam                     | ml       | ഒരു ഫയലിലേക്ക് എഴുതുന്നു
+121 | mongolian                     | mn       | файл руу бичих
+122 | meiteilon (manipuri)          | mni-mtei | ꯐꯥꯏꯜ ꯑꯃꯗꯥ ꯏꯕꯥ꯫
+123 | marathi                       | mr       | फाइलवर लिहित आहे
+124 | malay                         | ms       | menulis ke fail
+125 | malay (jawi)                  | ms-arab  | menulis ke fail
+126 | maltese                       | mt       | kitba għal fajl
+127 | marwadi                       | mwr      | एक फ़ाइल माथै लिखणो
+128 | myanmar (burmese)             | my       | ဖိုင်တစ်ခုသို့စာရေးပါ။
+129 | nepali                        | ne       | फाइलमा लेख्दै
+130 | nepalbhasa (newari)           | new      | फाइलय् च्वयेगु
+131 | nahuatl (eastern huasteca)    | nhe      | tlajkuiloli ipan se amatl
+132 | dutch                         | nl       | schrijven naar een bestand
+133 | norwegian                     | no       | skrive til en fil
+134 | sepedi                        | nso      | go ngwala go faele
+135 | nuer                          | nus      | gɔ̱a̱r kä pai̱l
+136 | nyanja (chichewa)             | ny       | kulembera ku fayilo
+137 | oromo                         | om       | gara faayilii tokkotti barreessuu
+138 | odia (oriya)                  | or       | ଏକ ଫାଇଲ୍ ଲେଖିବା |
+139 | punjabi                       | pa       | ਇੱਕ ਫਾਇਲ ਨੂੰ ਲਿਖਣਾ
+140 | punjabi (shahmukhi)           | pa-arab  | ਇੱਕ ਫਾਇਲ ਨੂੰ ਲਿਖਣਾ
+141 | pangasinan                    | pag      | mansusulat ed sakey a file
+142 | kapampangan                   | pam      | susulat keng file
+143 | papiamento                    | pap      | skirbiendo na un archivo
+144 | polish                        | pl       | zapisywanie do pliku
+145 | pashto                        | ps       | یو فایل ته لیکل
+146 | portuguese (portugal, brazil) | pt       | escrevendo em um arquivo
+147 | quechua                       | qu       | huk archivoman qillqay
+148 | romanian                      | ro       | scrierea într-un fișier
+149 | romani                        | rom      | xramosaripen anθ-jekh lil
+150 | russian                       | ru       | запись в файл
+151 | kinyarwanda                   | rw       | Kwandika Kuri Idosiye
+152 | sanskrit                      | sa       | सञ्चिकायां लेखनम्
+153 | yakut                         | sah      | файлга суруйуу
+154 | santali                       | sat      | ᱢᱤᱫ ᱨᱮᱫ ᱨᱮ ᱚᱞ
+155 | sicilian                      | scn      | scriviri nta nu file
+156 | sindhi                        | sd       | هڪ فائل ڏانهن لکڻ
+157 | shan                          | shn      | တႅမ်ႈသႂ်ႇၼႂ်းၾၢႆႇ
+158 | sinhala (sinhalese)           | si       | ගොනුවකට ලිවීම
+159 | slovak                        | sk       | zápis do súboru
+160 | slovenian                     | sl       | pisanje v datoteko
+161 | samoan                        | sm       | tusi i se faila
+162 | shona                         | sn       | kunyorera faira
+163 | somali                        | so       | ku qorista fayl
+164 | albanian                      | sq       | shkrimi në një skedar
+165 | serbian                       | sr       | писање у датотеку
+166 | sesotho                       | st       | ho ngolla faele
+167 | sundanese                     | su       | nulis kana file
+168 | susu                          | sus      | sEbEli file ma
+169 | swedish                       | sv       | skriva till en fil
+170 | swahili                       | sw       | kuandika kwa faili
+171 | silesian                      | szl      | zapis do pliku
+172 | tamil                         | ta       | ஒரு கோப்பில் எழுதுதல்
+173 | tulu                          | tcy      | ಒಂಜಿ ಫೈಲ್ ಗ್ ಬರೆಪುನವು
+174 | telugu                        | te       | ఒక ఫైల్‌కి వ్రాయడం
+175 | tetum                         | tet      | hakerek ba arkivu ida
+176 | tajik                         | tg       | навиштан ба файл
+177 | thai                          | th       | เขียนลงในไฟล์
+178 | tigrinya                      | ti       | ናብ ፋይል ምጽሓፍ
+179 | tiv                           | tiv      | ngeren kwagh ken faile
+180 | turkmen                       | tk       | faýla ýazmak
+181 | tagalog (filipino)            | tl       | pagsulat sa isang file
+182 | tok pisin                     | tpi      | raitim long wanpela fail
+183 | turkish                       | tr       | bir dosyaya yazma
+184 | kokborok                      | trp      | file o swimani
+185 | tsonga                        | ts       | ku tsala eka fayili
+186 | tatar                         | tt       | файлга язу
+187 | tumbuka                       | tum      | Kulemba mu fayilo
+188 | udmurt                        | udm      | файлэ гожтон
+189 | uyghur                        | ug       | ھۆججەتكە يېزىش
+190 | urdu                          | ur       | ایک فائل میں لکھنا
+191 | uzbek                         | uz       | faylga yozish
+192 | venetian                      | vec      | scrivare in un file
+193 | vietnamese                    | vi       | ghi vào một tập tin
+194 | waray                         | war      | pagsurat ha usa nga file .
+195 | xhosa                         | xh       | ukubhala kwifayile
+196 | yiddish                       | yi       | שרייבן צו אַ טעקע
+197 | yoruba                        | yo       | kikọ si faili kan
+198 | yucatec maya                  | yua      | ts'íib ti' jump'éel archivo
+199 | zapotec                       | zap      | bicaacabe lu ti archivu .
+200 | chinese                       | zh       | 写入文件
+201 | chinese (simplified)          | zh-cn    | 写入文件
+202 | zulu                          | zu       | ukubhala ifayela

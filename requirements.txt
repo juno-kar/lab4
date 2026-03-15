@@ -1,0 +1,4 @@
+deep_translator
+langdetect
+googletrans==3.1.0a0 ; python_version <= '3.12'
+googletrans==4.0.2 ; python_version >= '3.13'
